@@ -1,9 +1,13 @@
 Welcome to the slack_clone wiki!
 
+Live Chat
 
-Live chat
 Channels
+
 Direct Message
-Teams or multi-person DM
+
+Multi-Person DM
+
 Bonus: Search Messages
+
 Bonus: Notifications
