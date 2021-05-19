@@ -88,4 +88,4 @@ Ref: "groups_users"."groupId" < "groups"."id"
 Ref: "groups_messages"."groupId" < "groups"."id"
 
 
-![](./wiki/images/Slack_Temp_Schema.JPG)
+![](https://github.com/CodingInRhythm/slack_clone/wiki/Database-Schema/wiki/images/Slack_Temp_Schema.JPG)
