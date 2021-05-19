@@ -11,17 +11,19 @@ Welcome to the slack_clone wiki!
 - Stretch goal: Users can reply in thread.
 
 # Direct Message
+<!---
 - User should be able to see a list of contacts who are available on slack. 
   * so that the user can start a 1:1 chat with anyone of them. 
 - User should also be able to search for a contact from a list.
 - User should be able to see a list of all chat threads in one place so that user can quickly resume previous chats. 
-
+-->
 # Multi-Person DM
+<!---
 - User should be able to create a group of contacts with a name and description
   * so that users can chat simultaneously in one chat thread.
 - User should be able to see a list of all groups, the user is a member of
   * so that the user can send messages in any group. 
-
+-->
 # Bonus: Search Messages
 
 # Bonus: Notifications
