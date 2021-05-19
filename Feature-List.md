@@ -12,7 +12,7 @@ Welcome to the slack_clone wiki!
 
 # Direct Message
 - User should be able to see a list of contacts who are available on slack. 
-  * so that he/she can start a 1:1 chat with anyone of them. 
+  * so that the user can start a 1:1 chat with anyone of them. 
 - User should also be able to search for a contact from a list.
 - User should be able to see a list of all chat threads in one place so that user can quickly resume previous chats. 
 
