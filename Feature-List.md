@@ -3,7 +3,7 @@
 # Live Chat
 - User should be able to send, receive and view messages in real time in all environments
 
-# Channels
+## Channels
 - Channels are topic-specific groups
 - User should be able to subscribe to channels
 - User should see all channels they are subscribed to 
@@ -11,7 +11,7 @@
 - Stretch goal: Users can reply in thread.
 <!-- Stretch goal: Private, Public channels? -->
 
-# Direct Message
+## Direct Message
 <!---
 - User should be able to see a list of contacts who are available on slack. 
   * so that the user can start a 1:1 chat with anyone of them. 
@@ -20,7 +20,7 @@
 -->
 
 
-# Multi-Person DM
+## Multi-Person DM
 <!---
 - User should be able to create a group of contacts with a name and description
   * so that users can chat simultaneously in one chat thread.
@@ -29,6 +29,6 @@
 - Only users in the group chat should be able to see these messages
 - Stretch goal: Show `typing ...` message to the group members, when user is typing
 -->
-# Bonus: Search Messages
+## Bonus: Search Messages
 
-# Bonus: Notifications
+## Bonus: Notifications
