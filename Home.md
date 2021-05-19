@@ -1,6 +1,6 @@
 ## Welcome to the slack_clone wiki!
 
-### [MVP-Feature-List](https://github.com/CodingInRhythm/slack_clone/wiki/MVP-Feature-List)
+### [MVP-Feature-List](https://github.com/CodingInRhythm/slack_clone/wiki/Feature-List)
 
 ### [Database Schema](https://github.com/CodingInRhythm/slack_clone/wiki/Database-Schema)
 
