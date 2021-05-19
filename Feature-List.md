@@ -1,4 +1,4 @@
-Welcome to the slack_clone wiki!
+# Welcome to the slack_clone wiki!
 
 # Live Chat
 - User should be able to send, receive and view messages in real time in all environments
