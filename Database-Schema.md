@@ -86,3 +86,6 @@ Ref: "groups_users"."groupId" < "groups"."id"
 | message     | TEXT      | NOT NULL              |
 
 Ref: "groups_messages"."groupId" < "groups"."id"
+
+
+![](./wiki/images/Slack_Temp_Schema.JPG)
