@@ -19,7 +19,7 @@
 - Stretch goal: Show `typing ...` message to the group members, when user is typing
 
 
-## Multi-Person DM
+## Multi-Person DM (Groups)
 
 - User should be able to create a group of contacts with a name and description
   * so that users can chat simultaneously in one chat thread.
