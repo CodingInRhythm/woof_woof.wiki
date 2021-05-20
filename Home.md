@@ -10,4 +10,4 @@
 
 ### [Frontend Routes](https://github.com/CodingInRhythm/slack_clone/wiki/Frontend-Routes)
 
-### [User Story](https://github.com/CodingInRhythm/slack_clone/wiki/Frontend-Routes)
+### [User Story](https://github.com/CodingInRhythm/slack_clone/wiki/User-Story)
