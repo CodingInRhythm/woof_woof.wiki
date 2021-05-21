@@ -1,11 +1,11 @@
 # Welcome to the slack_clone wiki!
 
 ## New account creation, login, log out, and guest/demo log in
-Users can sign up, log in, and log out.
-Users can use a demo login to try the site.
-Users can't use certain features without logging in
-Logged in users are directed to their main application page which displays.
-Logged out users are directed to the splash page.
+- Users can sign up, log in, and log out.
+- Users can use a demo login to try the site.
+- Users can't use certain features without logging in
+- Logged in users are directed to their main application page which displays.
+- Logged out users are directed to the splash page.
 
 ## Hosting on Heroku
 
