@@ -1,5 +1,14 @@
 # Welcome to the slack_clone wiki!
 
+##. New account creation, login, log out, and guest/demo log in
+Users can sign up, log in, and log out.
+Users can use a demo login to try the site.
+Users can't use certain features without logging in
+Logged in users are directed to their main application page which displays.
+Logged out users are directed to the splash page.
+
+##. Hosting on Heroku
+
 ## Live Chat
 - User should be able to send, receive and view messages in real-time in all environments
 
@@ -27,6 +36,16 @@
   * so that the user can send messages in any group. 
 - Only users in the group chat should be able to see these messages
 - Stretch goal: Show `typing ...` message to the group members, when the user is typing
+
+## Production README
+Brief explanation of what the app is and does.
+How to start development environment
+Technologies used
+Link to live site
+Link to Wiki docs
+Discussion of two features that show off the team's technical abilities
+Discussion of both challenges faced and the way the team solved them
+Code snippets to highlight the best code
 
 ## Bonus: Search Messages
 
