@@ -17,6 +17,7 @@
 - User should be able to subscribe to channels
 - User should see all channels they are subscribed to 
 - All members of the channel should be able to see messages from all other members
+- Stretch goal: Implement event-based fetching on scroll
 - Stretch goal: Users can reply in the thread.
 - Stretch goal: Private, Public channels?
 
@@ -25,7 +26,7 @@
   * so that the user can start a 1:1 chat with anyone of them. 
 - User should also be able to search for a contact from a list.
 - User should be able to see a list of all chat threads on the sidebar so that the user can quickly resume previous chats. 
-- Stretch goal: Show `typing ...` message to the group members, when user is typing
+- Stretch goal: Show `typing ...` message to the group members, when the user is typing
 
 
 ## Multi-Person DM (Groups)
@@ -39,7 +40,7 @@
 
 ## Production README
 - Brief explanation of what the app is and does.
-- How to start development environment
+- How to start a development environment
 - Technologies used
 - Link to live site
 - Link to Wiki docs
