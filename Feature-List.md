@@ -26,6 +26,7 @@
   * so that the user can start a 1:1 chat with anyone of them. 
 - User should also be able to search for a contact from a list.
 - User should be able to see a list of all chat threads on the sidebar so that the user can quickly resume previous chats. 
+- Stretch goal: User should be able to save(bookmark) the message
 - Stretch goal: Show `typing ...` message to the group members, when the user is typing
 
 
@@ -36,6 +37,7 @@
 - User should be able to see a list of all groups, the user is a member of
   * so that the user can send messages in any group. 
 - Only users in the group chat should be able to see these messages
+- Stretch goal: User should be able to save(bookmark) the message
 - Stretch goal: Show `typing ...` message to the group members, when the user is typing
 
 ## Production README
