@@ -11,6 +11,7 @@
 | firstName       | STRING(255)   | NOT NULL              |
 | lastName        | STRING(255)   | NOT NULL              |
 | onlineStatus    | BOOLEAN       | NOT NULL              |
+| profile_photo   | TEXT          |                       |
 | createdAt       | DATETIME      | NOT NULL              |
 | updatedAt       | DATETIME      | NOT NULL              |
 
@@ -35,6 +36,7 @@ Ref: "direct_messages"."recipientId" < "users"."id"
 | ----------- | ----------- | --------------------- |
 | id          | INT         | NOT NULL, PRIMARY KEY |
 | name        | STRING(255) | NOT NULL              |
+| is_channel  | BOOLEAN     |                       |
 
 ## **`channels_users`**
 
@@ -58,6 +60,7 @@ Ref: "channels_users"."channelId" < "channels"."id"
 
 Ref: "channel_messages"."channelId" < "channels"."id"
 
+<!--
 ## **`groups`**
 
 | column name | data type   | details               |
@@ -86,6 +89,6 @@ Ref: "groups_users"."groupId" < "groups"."id"
 | message     | TEXT      | NOT NULL              |
 
 Ref: "groups_messages"."groupId" < "groups"."id"
-
+-->
 
 ![Slack_Temp_Schema](https://github.com/CodingInRhythm/slack_clone/blob/main/wiki/images/Slack_Temp_Schema.JPG)
