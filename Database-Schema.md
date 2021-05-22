@@ -5,12 +5,12 @@
 | column name     | data type     | details               |
 | --------------- | ------------- | --------------------- |
 | id              | INT           | NOT NULL, PRIMARY KEY |
-| userName        | STRING(50)    | NOT NULL, UNIQUE      |
+| username        | STRING(50)    | NOT NULL, UNIQUE      |
 | email           | STRING(255)   | NOT NULL, UNIQUE      |
 | hashed_password | STRING.BINARY | NOT NULL              |
-| firstName       | STRING(255)   | NOT NULL              |
-| lastName        | STRING(255)   | NOT NULL              |
-| onlineStatus    | BOOLEAN       | NOT NULL              |
+| firstname       | STRING(255)   | NOT NULL              |
+| lastname        | STRING(255)   | NOT NULL              |
+| online_status    | BOOLEAN       | NOT NULL              |
 | profile_photo   | TEXT          |                       |
 | createdAt       | DATETIME      | NOT NULL              |
 | updatedAt       | DATETIME      | NOT NULL              |
