@@ -35,8 +35,9 @@ Ref: "direct_messages"."recipientId" < "users"."id"
 | column name | data type   | details               |
 | ----------- | ----------- | --------------------- |
 | id          | INT         | NOT NULL, PRIMARY KEY |
+| user_id     | INT         | NOT NULL              |
 | name        | STRING(255) | NOT NULL              |
-| is_channel  | BOOLEAN     |                       |
+| is_channel  | BOOLEAN     | NOT NULL, DEFAULT=TRUE|
 
 ## **`channels_users`**
 
