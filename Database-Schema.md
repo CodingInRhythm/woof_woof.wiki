@@ -10,7 +10,7 @@
 | hashed_password | STRING.BINARY | NOT NULL              |
 | firstname       | STRING(255)   | NOT NULL              |
 | lastname        | STRING(255)   | NOT NULL              |
-| online_status    | BOOLEAN       | NOT NULL              |
+| online_status   | BOOLEAN       | NOT NULL              |
 | profile_photo   | TEXT          |                       |
 | createdAt       | DATETIME      | NOT NULL              |
 | updatedAt       | DATETIME      | NOT NULL              |
@@ -44,8 +44,8 @@ Ref: "direct_messages"."recipientId" < "users"."id"
 | column name | data type | details               |
 | ----------- | --------- | --------------------- |
 | id          | INT       | NOT NULL, PRIMARY KEY |
-| userId      | INT       | NOT NULL              |
-| channelId   | INT       | NOT NULL              |
+| user_id     | INT       | NOT NULL              |
+| channel_id  | INT       | NOT NULL              |
 
 Ref: "channels_users"."userId" < "users"."id"
 Ref: "channels_users"."channelId" < "channels"."id"
@@ -55,8 +55,8 @@ Ref: "channels_users"."channelId" < "channels"."id"
 | column name | data type | details               |
 | ----------- | --------- | --------------------- |
 | id          | INT       | NOT NULL, PRIMARY KEY |
-| userId      | INT       | NOT NULL              |
-| channelId   | INT       | NOT NULL              |
+| user_id     | INT       | NOT NULL              |
+| channel_id  | INT       | NOT NULL              |
 | message     | TEXT      | NOT NULL              |
 
 Ref: "channel_messages"."channelId" < "channels"."id"
