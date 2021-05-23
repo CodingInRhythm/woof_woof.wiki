@@ -23,8 +23,8 @@ Ref: "users"."id" < "groups_messages"."userId"
 | column name | data type | details               |
 | ----------- | --------- | --------------------- |
 | id          | INT       | NOT NULL, PRIMARY KEY |
-| senderId    | INT       | NOT NULL              |
-| recipientId | INT       | NOT NULL              |
+| sender_id   | INT       | NOT NULL              |
+| recipient_id| INT       | NOT NULL              |
 | message     | TEXT      | NOT NULL              |
 
 Ref: "direct_messages"."senderId" < "users"."id"
