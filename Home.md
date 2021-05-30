@@ -1,6 +1,6 @@
-## Welcome to the slack_clone wiki!
+## Welcome to the Woof Woof wiki!
 
-slack_clone is a web application clone based on Slack using Javascript, Flask, React, Redux and PostgresSQL.
+Woof Woof is a web application clone based on Slack using Javascript, Flask, React, Redux and PostgresSQL.
 
 ### [MVP-Feature-List](https://github.com/CodingInRhythm/slack_clone/wiki/Feature-List)
 List of features needed for the minimum viable product, MVP
